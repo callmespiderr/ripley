@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: "Bigshot One", serif;
+    font-weight: 400;
+    font-style: normal;
+    padding-bottom: 50px;
+    background: url(contbcg.jpg) center/cover no-repeat;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1200px;
+    text-align: center;
+    padding: 20px 0 50px;
+    background: url(d.jpeg) center/cover fixed;
+}
+
+.header {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.header__title {
+    color: rgb(255, 255, 255);
+}
+
+.header__sub-tittle {
+    color: rgb(255, 0, 0);
+    font-size: xx-large;
+    margin: 1rem;
+}
+
+.header__preview {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    border: 5px solid #fff;
+    object-fit: cover;
+}
+
+.about {
+    margin: 0 auto;
+    max-width: 700px;
+    padding: 0 10px;
+}
+
+.about__tittle {
+    color: #fff;
+}
+
+span {
+    color: red;
+}
+
+.Swindler {
+    color: red;
+}
+
+.about__content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.about__img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.about__text {
+    color: #fff;
+    text-align: left;
+    width: 320px;
+}
+
+.character {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 5px;
+}
+.characters__tittle {
+    color: #fff;
+}
+.character__wrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.characters__items {
+    width: 100%;
+    max-width: 200px;
+    object-fit: cover;
+    padding: 10px;
+}
+
